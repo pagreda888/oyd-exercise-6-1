@@ -1,0 +1,11 @@
+aws_internet_gateway.this
+aws_route_table.public
+aws_route_table_association.public[0]
+aws_route_table_association.public[1]
+aws_security_group.app
+aws_security_group.web
+aws_subnet.private[0]
+aws_subnet.private[1]
+aws_subnet.public[0]
+aws_subnet.public[1]
+aws_vpc.this
